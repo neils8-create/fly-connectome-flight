@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Large data — raw connectome downloads stay local, never committed
+data/raw/
+*.h5
+*.hdf5
+*.sqlite
+*.feather
+*.parquet
+
+# Model checkpoints (large) — keep small final matrices only, in results/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets — CAVE/FlyWire API tokens NEVER get committed
+*.env
+.env
+secrets/
+cave-secret.json
